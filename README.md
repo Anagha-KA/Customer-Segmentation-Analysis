@@ -7,7 +7,6 @@ This is an **Unsupervised Machine Learning** project that uses the **RFM (Recenc
 
 ### 📷 Project Preview
 ![Customer Segments 3D Plot](dashboard_screenshot.png)
-*(Note: Replace 'dashboard_screenshot.png' with the actual name of the screenshot you uploaded)*
 
 ### 🛠️ Tech Stack
 * **Language:** Python
@@ -44,4 +43,4 @@ The K-Means algorithm identified 4 distinct customer personas:
     *The script will generate a synthetic dataset automatically if no CSV is provided, or load 'online_retail_II.csv' if present.*
 
 ---
-*Created by [Your Name]*
+*Created by Anagha K A*
